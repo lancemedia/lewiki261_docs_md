@@ -102,22 +102,25 @@ Ces éléments pourront être demandés dans le cadre d'une vérification ou d'u
 
 ---
 
-## 9. Conditions de remboursement
+## 9. Politique de remboursement
 
-Seules les transactions :
+Les paiements effectués sur Wiki261 sont définitifs.
 
-* validées avec succès par MVola ;
-* effectivement créditées sur le compte MVola de Lance Media SARL ;
-* vérifiées comptablement par Lance Media SARL ;
-* accompagnées d'une référence de transaction valide ;
+Les services proposés par Wiki261 étant principalement des services numériques, des abonnements, des prestations de visibilité, de publication et de promotion, aucun remboursement n'est accordé après validation du paiement et activation du service.
 
-peuvent faire l'objet d'une demande de remboursement.
+Aucun remboursement ne pourra être accordé notamment dans les cas suivants :
 
-Les transactions en échec, rejetées, annulées ou non créditées sur le compte MVola de Lance Media SARL ne peuvent donner lieu à aucun remboursement par Wiki261.
+* changement d'avis du client ;
+* erreur de choix d'offre ou d'abonnement ;
+* interruption volontaire de l'utilisation du service ;
+* absence de résultats commerciaux, de contacts, de ventes ou de visibilité attendus ;
+* utilisation partielle ou totale du service ;
+* demande de résiliation à l'initiative du client.
 
-Toute demande de remboursement est soumise à une vérification préalable par Lance Media SARL.
+Par exception, Lance Media SARL se réserve le droit d'examiner une demande de remboursement uniquement en cas d'erreur technique avérée imputable à Wiki261 ayant empêché totalement la fourniture du service acheté.
 
-Lance Media SARL se réserve le droit de demander toute information complémentaire permettant de vérifier la réalité de la transaction.
+Dans tous les cas, les frais de transaction, frais de transfert et frais liés au mode de paiement demeurent à la charge du client et ne sont pas remboursables.
+
 
 ---
 
